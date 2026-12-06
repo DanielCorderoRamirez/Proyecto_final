@@ -28,7 +28,7 @@ exploracion_activa = True
 
 # Repetir el menú mientras continúe la exploración
 while exploracion_activa:
-    print("\nMENÚ DE EXPLORACIÓN")
+    print("MENÚ DE EXPLORACIÓN")
     print("1. Analizar terreno")
     print("2. Recolectar muestra")
     print("3. Realizar observación")
@@ -76,7 +76,7 @@ while exploracion_activa:
             print("Opción no válida.")
 
 # Salida del resumen final
-print("\nRESUMEN DE LA EXPLORACIÓN")
+print("RESUMEN DE LA EXPLORACIÓN")
 print("Actividades realizadas:", actividades_realizadas)
 print("Muestras recolectadas:", muestras_recolectadas)
 print("Puntos científicos:", puntos_cientificos)
